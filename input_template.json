@@ -1,0 +1,6 @@
+{
+  "media_file_path": "/path/to/zoom_recording.mp4",
+  "meeting_date": "2024-04-15",
+  "google_drive_folder_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs",
+  "oauth2_credentials_path": "/path/to/credentials.json"
+}

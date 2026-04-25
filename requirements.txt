@@ -1,0 +1,27 @@
+# Core agentic framework
+crewai>=0.80.0
+crewai-tools>=0.14.0
+
+# LLM providers (OpenAI is default; swap for others as needed)
+openai>=1.30.0
+
+# Audio/video transcription
+# faster-whisper uses CTranslate2 (no llvmlite/numba/LLVM dependency).
+# CPU: compute_type=int8 (default). GPU: set WHISPER_DEVICE=cuda → uses float16.
+faster-whisper>=1.0.0
+ffmpeg-python>=0.2.0
+moviepy>=1.0.3
+
+# Google APIs
+google-api-python-client>=2.130.0
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# Utilities
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+
+# Jupyter kernel registration and notebook widgets
+ipykernel>=6.0.0
+ipywidgets>=8.0.0
