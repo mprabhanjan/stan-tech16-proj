@@ -1,3 +1,19 @@
+# The Motivation / Use-case:
+
+Problem Statement:
+Every month, my daughter's shool Parent-Teacher Council (PTC), just like every other school in USA,  meets to discuss important issues related to kids, their leraning, teachers, the school environment, budgetting, etc.  As a secretary to the board, my job is to keep the minutes of the meeting, and get it approved in the next meeting.
+You would think keeping meeting minutes is such a trivial job now a days with Zoom, Google-Meet, etc, supporting AI powered meeting minutes generation, but the School & the School Districts are not so fast in embracing these newer technologies due to governance, legacy subscriptions, and budgetting constraints. In our case, the School District has a legacy Zoom subscription and a policy that does not allow automatic meeting minutes.
+
+Solution:
+  Build an Agentic AI sytem that, given a meeting recording, generates meeting minutes, creates a document of preferred type, and stores or uploads it at a preferred location.
+
+ Why Agentic AI?
+  While at first glance this might seem like a glorified automation, and in its current form that's somewhat true, the potential to make this more flexible by leverging the skills of the LLMs exists: (i) the encoding format of the input audio file need not be fixed, let the LLM figure out how to deal with any format; (ii) the file format for the MoMs need not be fixed to google doc, let the LLM figure out how to generate if other formats are asked for (potentially LLM generating the code on the fly with appropriate prompt changes TBD); (iii) the upload destination can be anything (School PTC Website, Box, AWS S3, ...); let LLM figure out what tools to use, and potentiall come up with the required code as required (TBD). Hence an Agentic AI system with differnt agents for each task is deliberately chosen for these future enhancements.
+
+Why Input is a JSON File:
+ The longer term goal is to expose an API that that takes the required arguments and does the job, so this tool can be easily integrated with the school's PTC Website, but this is a future enhancement.
+
+
 # PTC Meeting Minutes — CrewAI Pipeline
 
 An agentic AI pipeline that takes a Zoom recording (`.mp4` / `.m4a`), transcribes it, generates structured meeting minutes, and publishes them to Google Drive — fully automated, end-to-end.
